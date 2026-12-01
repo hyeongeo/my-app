@@ -1,0 +1,6 @@
+{
+  "name": "인하공전 마켓 (InhaTC Market)",
+  "description": "외부인 0%, 인하공전 재학생 인증 기반 안전한 실습 기자재·전공서적·학과 돱바 캠퍼스 직거래 마켓",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
